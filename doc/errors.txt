@@ -125,6 +125,13 @@ BR/EDR connection canceled
 	drop, orincoming disconnection request before connection request is
 	completed.
 
+BR/EDR connection access denied
+==============================
+	errno:	EACCES
+
+	The transport did not grant access. Authentication failure is one
+	possible cause; this error alone does not mean the link key is missing.
+
 BR/EDR connection unknown error
 ===============================
 	errno:	ENOSYS

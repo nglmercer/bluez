@@ -596,6 +596,11 @@ unit_test_tester_SOURCES = unit/test-tester.c
 unit_test_tester_LDADD = src/libshared-glib.la lib/libbluetooth-internal.la \
 								$(GLIB_LIBS)
 
+unit_tests += unit/test-error
+
+unit_test_error_SOURCES = unit/test-error.c src/error.c src/error.h
+unit_test_error_LDADD = gdbus/libgdbus-internal.la $(GLIB_LIBS) $(DBUS_LIBS)
+
 unit_tests += unit/test-mainloop
 
 unit_test_mainloop_SOURCES = unit/test-mainloop.c

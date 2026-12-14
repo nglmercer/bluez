@@ -176,6 +176,8 @@ static const char *btd_error_bredr_str(int err)
 		return ERR_BREDR_CONN_ABORT_BY_LOCAL;
 	case EPROTO:
 		return ERR_BREDR_CONN_LMP_PROTO_ERROR;
+	case EACCES:
+		return ERR_BREDR_CONN_ACCESS_DENIED;
 	case EBADE:
 		return ERR_BREDR_CONN_KEY_MISSING;
 	default:
